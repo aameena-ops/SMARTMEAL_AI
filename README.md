@@ -71,24 +71,40 @@ Deploy using Flask / Streamlit
 Add real-time prediction system
 ---
 
+# SmartMeal AI – Enhanced & Extended Version
+
 ## Project Credits & Contributions
 
 ### Original Author
 **Halanda Mulakkayala**
 
-This project is based on the original SmartMeal AI project.
+This project is based on the original SmartMeal AI project developed by Halanda Mulakkayala. The original project provided the foundation for further development and enhancements.
 
 ### Further Development & Enhancements
-**Developed and maintained by: [Shaik Mohammed Aameena Thabassum]**
+**Further Developer & Project Maintainer: Shaik Mohammed Aameena Thabassum**
 
-I have further developed and enhanced the original project through:
+I have independently extended and modified the original project, introducing additional improvements and refinements to enhance its functionality and usability.
 
-- Modifications and improvements to the application (`app.py`).
-- Development and integration of a Gradio-based interface.
-- Updates to project dependencies (`requirements.txt`).
-- Additional code modifications and functionality improvements.
-- Further testing and refinement of the application.
+My contributions include:
+
+- **Application Improvements:** Modified and enhanced the existing application (`app.py`).
+- **Gradio Integration:** Developed and integrated an additional Gradio-based interface.
+- **Dependency Management:** Updated and modified project dependencies in `requirements.txt`.
+- **Code Enhancements:** Made additional modifications and improvements across the existing project files.
+- **Further Development:** Worked on improving the application's structure, functionality, and overall usability.
+- **Testing & Refinement:** Performed additional testing and refinements during development.
+
+### Project Ownership & Maintenance
+
+- **Original Author:** Halanda Mulakkayala
+- **Further Developer:** Shaik Mohammed Aameena Thabassum
+- **Project Maintainer:** Shaik Mohammed Aameena Thabassum
+- **Repository:** [SMARTMEAL_AI](https://github.com/aameena-ops/SMARTMEAL_AI)
 
 ### Acknowledgements
-I would like to acknowledge the original developer for the foundational work while recognizing my own contributions to the further development of this project.
 
+I sincerely acknowledge Halanda Mulakkayala for the original concept and foundational development of SmartMeal AI.
+
+This enhanced version represents my additional development efforts, modifications, and improvements built upon the original work.
+
+All original contributions are credited to their respective authors.
