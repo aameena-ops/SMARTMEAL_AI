@@ -69,7 +69,26 @@ Improve model accuracy
 Deploy using Flask / Streamlit
 
 Add real-time prediction system
+---
 
-👨‍💻**Author**
+## Project Credits & Contributions
 
-Halanda Mulakkayala
+### Original Author
+**Halanda Mulakkayala**
+
+This project is based on the original SmartMeal AI project.
+
+### Further Development & Enhancements
+**Developed and maintained by: [Shaik Mohammed Aameena Thabassum]**
+
+I have further developed and enhanced the original project through:
+
+- Modifications and improvements to the application (`app.py`).
+- Development and integration of a Gradio-based interface.
+- Updates to project dependencies (`requirements.txt`).
+- Additional code modifications and functionality improvements.
+- Further testing and refinement of the application.
+
+### Acknowledgements
+I would like to acknowledge the original developer for the foundational work while recognizing my own contributions to the further development of this project.
+
